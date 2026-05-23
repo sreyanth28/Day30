@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Data",
+    "\\Models",
+    "\\obj",
+    "\\obj\\Debug",
+    "\\Views",
+    "\\Views\\Admin",
+    "\\Views\\Home",
+    "\\Views\\Products",
+    "\\Views\\Seller"
+  ],
+  "SelectedNode": "\\Views\\Products\\Create.cshtml",
+  "PreviewInSolutionExplorer": false
+}
